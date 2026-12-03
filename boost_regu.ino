@@ -1,3 +1,16 @@
+/*
+ * ============================================================================
+ *  Project     : Closed-Loop DC-DC Boost Regulator (50 kHz PI Controller)
+ *  File        : boost_regulator_final.ino
+ *  Author      : Ahmed Diaa Lashin
+ *  Department  : Electronics & Communications Engineering (3rd Year)
+ *  University  : Al-Azhar University
+ *  Date        : December 2026
+ * ============================================================================
+ */
+
+
+
 #include <LiquidCrystal.h>
 
 LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
