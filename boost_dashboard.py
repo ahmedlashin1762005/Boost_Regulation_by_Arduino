@@ -1,3 +1,15 @@
+"""
+============================================================================
+ Project     : Closed-Loop DC-DC Boost Regulator - Live Oscilloscope
+ File        : boost_dashboard.py
+ Author      : Ahmed Diaa Lashin
+ Department  : Electronics & Communications Engineering (3rd Year)
+ University  : Al-Azhar University
+ Date        : December 2026
+============================================================================
+"""
+
+
 import csv
 import math
 import time
